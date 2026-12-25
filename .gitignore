@@ -1,0 +1,19 @@
+# Kaggle API credentials (NEVER commit this!)
+kaggle.json
+
+# Dataset & large files
+data/
+*.zip
+*.tar.gz
+*.csv
+
+# Saved model weights
+*.keras
+*.h5
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
