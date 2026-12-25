@@ -46,10 +46,10 @@ Evaluated on the validation set (`2,024` images):
 ## Visuals
 
 ### Sample Images
-![Sample Images](slide12_samples.png)
+![Sample Images](sample_images.png)
 
 ### Data Augmentation Comparison
-![Data Augmentation](slide16_augmentation.png)
+![Data Augmentation](data_augmentation.png)
 
 ## How to Run
 1. Open `Transfer_Learning.ipynb` in **Google Colab**.
